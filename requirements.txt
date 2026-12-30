@@ -1,0 +1,7 @@
+# Kulüp Turnuva Eşleştirme Sistemi – gerekli paketler
+# Kurulum:  pip install -r requirements.txt
+PyQt6>=6.5
+pandas>=2.0
+matplotlib>=3.7
+reportlab>=4.0
+openpyxl>=3.1
